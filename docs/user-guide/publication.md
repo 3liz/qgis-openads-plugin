@@ -68,7 +68,7 @@ et le titre `Répertoire principal` alors le projet sera accessible avec l'URL d
 Pour la configuration du logiciel OpenADS, il est nécessaire de fournir 2 URLs :
 
 * Le lien URL_SIG qui est de la forme **demo.lizmap.com/lizmap**/index.php/view/map/?repository=**rep1**&project=openads
-* Le lien BASE_URL qui est de la forme **demo.lizmap.com/lizmap**/openads.php/service/**rep1**~openads/
+* Le lien BASE_URL qui est de la forme **demo.lizmap.com/lizmap**/openads.php/services/**rep1**~openads/
 
 Vous devez adapter les 2 URLs en fonction :
 
